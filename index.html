@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <!-- *Css Connection -->
+    <link rel="stylesheet" href="./styles/style.css" />
+
+    <!-- *BS Connection -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <section class="container">
+      <header>
+        <!-- Top -->
+        <div class="header-top">
+          <h1 class="app-title">Hava Durumu</h1>
+
+          <div class="controls">
+            <div class="unit-toggle">
+              <button value="metric" class="active">°C</button>
+              <button value="imperial">°F</button>
+            </div>
+
+            <button class="theme-btn">
+              <i class="bi bi-moon-fill"></i>
+            </button>
+          </div>
+        </div>
+        <!-- Form -->
+        <form id="search-form">
+          <input
+            type="search"
+            placeholder="Şehir adı giriniz..."
+            id="city-input"
+            list="city-list"
+          />
+
+          <datalist id="city-list"> </datalist>
+          <button type="submit" class="primary-btn" id="search-btn">
+            <i class="bi bi-search"></i>
+          </button>
+          <button type="button" class="ghost-btn" id="locate-btn">
+            <i class="bi bi-crosshair"></i>
+          </button>
+        </form>
+
+        <!-- önceden aratılan şehirler  (resent-chips) -->
+
+        <div class="recent-chips">
+          <!-- <button class="chip">Ankara</button>
+          <button class="chip">İstanbul</button>
+          <button class="chip">Adana</button> -->
+        </div>
+      </header>
+
+      <!-- Main -->
+
+      <main>
+        <!-- *Weather -->
+
+        <div class="weather-container">
+          <!-- <article class="weather-card">
+          
+            <div class="weather-header">
+              <div class="location-info">
+                <h2>Adana.TURKEY</h2>
+                <div><img src="https://picsum.photos/200" alt="bayrak" /></div>
+              </div>
+              <p id="date">17.10.2025</p>
+            </div>
+
+            <div class="weather-info">
+              <div class="temperature">
+                <h3>30 C</h3>
+                <p>Hissedilen <span>32 C</span></p>
+              </div>
+
+              <div class="weather-icon">
+                <img src="https://picsum.photos/200" />
+                <p>Açık</p>
+              </div>
+            </div>
+
+            ->
+            <div class="weather-details">
+             
+              <div class="details">
+                <i class="bi bi-arrow-down"></i>
+                <div>
+                  <p>Min</p>
+                  <b>27 c</b>
+                </div>
+              </div>
+            
+              <div class="details">
+                <i class="bi bi-arrow-up"></i>
+                <div>
+                  <p>Max</p>
+                  <b>35 C</b>
+                </div>
+              </div>
+            
+              <div class="details">
+                <i class="bi bi-wind"></i>
+                <div>
+                  <p>Rüzgar Hızı</p>
+                  <b>17 km/h</b>
+                </div>
+              </div>
+         
+              <div class="details">
+                <i class="bi bi-wind"></i>
+                <div>
+                  <p>Rüzgar Derecesi</p>
+                  <b>200°</b>
+                </div>
+              </div>
+          
+              <div class="details">
+                <i class="bi bi-droplet"></i>
+                <div>
+                  <p>Nem</p>
+                  <b>83 %</b>
+                </div>
+              </div>
+           
+              <div class="details">
+                <i class="bi bi-speedometer2"></i>
+                <div>
+                  <p>Basınç</p>
+                  <b>100 hPa</b>
+                </div>
+              </div>
+              
+              <div class="details">
+                <i class="bi bi-eye"></i>
+                <div>
+                  <p>Görüş</p>
+                  <b>20 km</b>
+                </div>
+              </div>
+          
+              <div class="details">
+                <i class="bi bi-cloud"></i>
+                <div>
+                  <p>Bulut</p>
+                  <b>0 %</b>
+                </div>
+              </div>
+             
+              <div class="details">
+                <i class="bi bi-sun"></i>
+                <div>
+                  <p>Gün Doğumu</p>
+                  <b>06.35</b>
+                </div>
+              </div>
+       
+              <div class="details">
+                <i class="bi bi-moon"></i>
+                <div>
+                  <p>Gün Batımı</p>
+                  <b>18.48</b>
+                </div>
+              </div>
+            </div>
+          </article> -->
+        </div>
+
+        <!-- error message -->
+        <div id="error-massage"></div>
+        <!-- loader -->
+        <div class="loader-overlay" id="loader">
+          <div class="loader"></div>
+        </div>
+      </main>
+    </section>
+    <!-- * JS Connection -->
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
